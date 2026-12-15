@@ -45,14 +45,3 @@ npm run examples -- --headed
 
 Für die Schritt-für-Schritt-Demo startet ihr mit `npm run examples -- --debug`. Im Playwright Inspector führt **Step over** jeweils den nächsten Schritt aus.
 
-### T11 · KI-Demo
-
-Für den Live-Teil liegen die [KI-Prompts](materials/KI-Demo.md), [Anforderungen](materials/Anforderungen.pdf) und [Locators](materials/Locators.md) im Ordner `materials/`. Person 2 verwendet `tests/ai/T11-ki.spec.ts`.
-
-```bash
-npm run ai -- --headed
-npm run challenge -- --grep T11 --headed
-npm run report
-```
-
-Sobald der Test in `T11-ki.spec.ts` eingesetzt ist, kannst du ihn mit `npm run ai -- --debug` Schritt für Schritt am Beamer zeigen.
