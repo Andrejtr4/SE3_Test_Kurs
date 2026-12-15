@@ -1,14 +1,22 @@
-# Juice Shop · UI-Testing-Workshop
+## Zum Anfang
+
+Einmal vor dem Workshop im Ordner mit `package.json` ausführen.
+
+```bash
+npm ci
+npm run setup
+npm run examples
+```
 
 ## Für die Teams
 
 1. Öffnet eure Datei unter `tests/human/`. G01 bearbeitet T01, G02 bearbeitet T02 usw. bis G10 und T10.
 2. Ersetzt die Zeile mit `TODO` durch ein bis zwei Playwright-Zeilen. Die Klickfolge steht schon in der Datei. `tests/examples/demo-apfelsaft.spec.ts` zeigt eine vollständige Prüfung. Entfernt anschließend `.skip`.
-3. Prüft zuerst den Referenzshop. Auf Ansage vergleicht ihr beide Shops. Ersetzt `T08` durch eure Test-ID. Mit `--headed` öffnet sich Chromium, damit ihr die Klicks seht.
+3. Prüft zuerst den Referenzshop. Auf Ansage vergleicht ihr beide Shops. Ersetzt `T08` durch eure Test-ID. Mit `--debug` öffnet sich Chromium, damit ihr die Klicks seht.
 
 ```bash
-npm run human -- --grep T08 --headed
-npm run challenge -- --grep T08 --headed
+npm run human -- --grep T08 --debug
+npm run challenge -- --grep T08 --debug
 npm run report
 ```
 
@@ -27,20 +35,12 @@ Tragt auf Conceptboard für eure Test-ID ein, ob der Referenz- und der Challenge
 | G09 | `T09-rabattcode-ungueltig.spec.ts` | A13 · `INVALID` wird abgelehnt |
 | G10 | `T10-lagerbestand.spec.ts` | A05 · Nach dem sechsten Versuch bleiben es fünf Mangosäfte |
 
-## Für die Kursleitung
 
-Einmal vor dem Workshop im Ordner mit `package.json` ausführen.
-
-```bash
-npm ci
-npm run setup
-npm run examples
-```
 
 ### Apfelsaft-Demo am Beamer
 
 ```bash
-npm run examples -- --headed
+npm run examples -- --debug 
 ```
 
 Für die Schritt-für-Schritt-Demo startet ihr mit `npm run examples -- --debug`. Im Playwright Inspector führt **Step over** jeweils den nächsten Schritt aus.
